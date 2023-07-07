@@ -18,4 +18,10 @@ To capture Hdmi-in with rk3588
 
 `ffmpeg -f v4l2 -i /dev/video0 -framerate 60 -video_size 1920x1080 -c:v h264 out.mp4`
 
+OBS Usage:
+
+Go to settings->output->recording->type and set it to "Custom Output", set the video encoder to "hevc/h264_rkmpp_encoder".
+For best performance use the Pipewire Screen capture.
+![image](https://github.com/hbiyik/FFmpeg/assets/24766436/2e6af1c5-904f-404f-9b72-6b5861a24290)
+
 
