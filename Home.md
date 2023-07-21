@@ -42,6 +42,10 @@ To transcode to h265/hevc
 
 `ffmpeg -i input.mp4 -c:v hevc out.mp4`
 
+To transcode to vp8
+
+`ffmpeg -i input.mp4 -c:v out out.kv`
+
 To capture screen with kmsgrab
 
 `sudo ffmpeg -device /dev/dri/card0 -framerate 60 -f kmsgrab -i - -c:v h264 out.mp4`
@@ -53,6 +57,10 @@ To capture webcam (/dev/video1 is the v4l2 device)
 To capture Hdmi-in with rk3588
 
 `ffmpeg -f v4l2 -i /dev/video0 -framerate 60 -video_size 1920x1080 -c:v h264 out.mp4`
+
+To scale to different resolution
+
+`ffmpeg -i input.mp4 -c:v h264 -width 1280 -height 720 out.mp4`
 
 OBS Usage:
 
