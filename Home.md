@@ -77,7 +77,7 @@ Encoder h264_rkmpp_encoder [h264 (rkmpp encoder )]:
     General capabilities: delay avoidprobe hardware 
     Threading capabilities: none
     Supported hardware devices: 
-    Supported pixel formats: nv24 yuyv422 uyvy422 nv16 yuv422p bgr24 bgra bgr0 nv12 yuv420p drm_prime
+    Supported pixel formats: nv24 yuv444p nv16 yuv422p bgr24 yuyv422 uyvy422 bgra bgr0 nv12 yuv420p drm_prime
 rkmpp_h264_encoder AVOptions:
   -rc_mode           <int>        E..V....... Set rate control mode (from 0 to 4) (default CBR)
      VBR             0            E..V.......
@@ -127,7 +127,7 @@ Encoder hevc_rkmpp_encoder [hevc (rkmpp encoder )]:
     General capabilities: delay avoidprobe hardware 
     Threading capabilities: none
     Supported hardware devices: 
-    Supported pixel formats: nv24 yuyv422 uyvy422 nv16 yuv422p bgr24 bgra bgr0 nv12 yuv420p drm_prime
+    Supported pixel formats: nv24 yuv444p nv16 yuv422p bgr24 yuyv422 uyvy422 bgra bgr0 nv12 yuv420p drm_prime
 rkmpp_hevc_encoder AVOptions:
   -rc_mode           <int>        E..V....... Set rate control mode (from 0 to 4) (default CBR)
      VBR             0            E..V.......
