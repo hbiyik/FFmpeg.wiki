@@ -153,3 +153,24 @@ rkmpp_hevc_encoder AVOptions:
      6.2             186          E..V.......
      8.5             255          E..V.......
 ```
+
+To get vp8 encoder configuration options
+```
+[alarm@alarm testfiles]$ ffmpeg -h encoder=vp8_rkmpp_encoder
+Encoder vp8_rkmpp_encoder [vp8 (rkmpp encoder )]:
+    General capabilities: delay avoidprobe hardware 
+    Threading capabilities: none
+    Supported hardware devices: 
+    Supported pixel formats: nv16 yuv422p yuyv422 uyvy422 bgra bgr0 nv12 yuv420p drm_prime
+rkmpp_vp8_encoder AVOptions:
+  -rc_mode           <int>        E..V....... Set rate control mode (from 0 to 4) (default CBR)
+     VBR             0            E..V.......
+     CBR             1            E..V.......
+     CQP             2            E..V.......
+     AVBR            3            E..V.......
+  -quality_min       <int>        E..V....... Minimum Quality (from 1 to 100) (default 50)
+  -quality_max       <int>        E..V....... Maximum Quality (from 1 to 100) (default 100)
+  -width             <int>        E..V....... scale to Width (from 0 to 4096) (default 0)
+  -height            <int>        E..V....... scale to Height (from 0 to 4096) (default 0)
+
+```
