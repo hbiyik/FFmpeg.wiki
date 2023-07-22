@@ -17,7 +17,7 @@ To compile the rkmpp you need to configure the ffmpeg with the flag --enable-rkm
 make
 ```
 
-Please note that, for fast memory transfers, `mpp` library uses `/dev/dma_heap/system-uncached-dma32` device. And on default [rockchip vendor kernel](https://github.com/rockchip-linux/kernel/tree/develop-5.10) those devices are restricted to `video` user group.
+Please note that, for fast memory transfers, `mpp` library uses `/dev/dma_heap/system-uncached-dma32` device. And on default [rockchip vendor kernel](https://github.com/rockchip-linux/kernel/tree/develop-5.10) based oses, those devices are restricted to `video` user group.
 
 This means that if you want to use rkmpp based decoders make sure your user acccount is a member of `video`
 
