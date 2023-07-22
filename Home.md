@@ -178,3 +178,13 @@ rkmpp_vp8_encoder AVOptions:
   -height            <int>        E..V....... scale to Height (from 0 to 4096) (default 0)
 
 ```
+
+### DECODER USAGE
+
+Normally decoder is transparent and does not need any configuration except some environment values:
+
+```
+FFMPEG_RKMPP_LOG_FPS=1 : prints some nice statistics about the decoder, useful to analyze the latency of decoder
+FFMPEG_RKMPP_PIXFMT=YUV420P|NV12|DRMPRIME : can be either of 3 possible pixel format. When this is set, the output format is forced regardless of what the api user asks for
+FFMPEG_RKMPP_NORGA=1 : When set, the decoder bypasses any librga usage and fallsback to simd based libyuv conversion
+```
