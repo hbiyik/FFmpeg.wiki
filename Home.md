@@ -44,7 +44,7 @@ To transcode to h265/hevc
 
 To transcode to vp8
 
-`ffmpeg -i input.mp4 -c:v out out.kv`
+`ffmpeg -i input.mp4 -c:v vp8 out.kv`
 
 To capture screen with kmsgrab
 
