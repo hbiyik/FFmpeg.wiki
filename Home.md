@@ -8,7 +8,7 @@ To enable rkmpp decoder and encoder you need below extra libraries:
 * [librga-multi](https://github.com/JeffyCN/mirrors/tree/linux-rga-multi)
 * [libyuv](https://chromium.googlesource.com/libyuv/libyuv/)
 
-Please prefer latest versions of those libraries.
+Please use latest versions of those libraries, espcially mpp, and rga which are not very backwards compatible.
 
 To compile the rkmpp you need to configure the ffmpeg with the flag --enable-rkmpp and this will lead the below command with its dependencies
 
